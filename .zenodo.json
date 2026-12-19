@@ -1,0 +1,14 @@
+{
+  "title": "Model code and data for: Health, economic and distributional effects of sugar-sweetened beverage taxes in Türkiye: a modelling study",
+  "description": "Proportional multistate life table model, parameter tables and product label data used to estimate the health, economic and distributional effects of sugar-sweetened beverage taxes in Türkiye.",
+  "creators": [
+    {
+      "name": "Arslan Yüksel, Ezgi",
+      "affiliation": "Haliç University, Istanbul, Türkiye",
+      "orcid": "0000-0003-0624-4711"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "keywords": ["sugar-sweetened beverages", "taxation", "obesity", "simulation model", "Türkiye"]
+}
