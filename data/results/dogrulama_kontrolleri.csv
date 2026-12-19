@@ -1,0 +1,15 @@
+Kontrol,Model,Hedef/Referans,Tuttu mu?
+"Başlangıç obezite, ana analiz (TBSA ölçülmüş; 2025 nüfus ağırlıklı)",%33.3 (E %25.7 / K %40.9),"TBSA 15+: E %24,6 / K %39,1",True
+"Başlangıç obezite, duyarlılık (TÜİK 2025 beyan kalibrasyonu)",%21.8 (E %18.7 / K %24.8),"%21,8 (E %18,7 / K %24,8)",True
+T2D prevalansı (milyon),9.01,"8,66 (GBD)",True
+T2D prevalansı 15+ (%),13.1%,"%11,9 beyan (GBD ≈ %12,6)",True
+"Başlangıç yılı yeni vaka, T2D (model S0)","370,433 (+1%)","GBD 2023: 367,047",True
+"Başlangıç yılı yeni vaka, İKH (model S0)","239,799 (+5%)","GBD 2023: 227,450",True
+"Başlangıç yılı yeni vaka, İnme (model S0)","61,831 (+5%)","GBD 2023: 58,637",True
+Örnek hesap S1 (kg),-0.6921,"-0,6921",True
+Örnek hesap S2 (kg),-1.3842,"-1,3842",True
+Hall: -40 kcal → 1. yıl / 5. yıl (kg),-0.91 / -1.82,"-1 / -1,8",True
+S1 tüketim değişimi: formül (temel değerler) / Monte Carlo ortalaması,-13.1% / -13.1%,"Andreyeva -14,6 [-20,4; -8,8]; Teng -10",True
+S2 tüketim değişimi: formül (temel değerler) / Monte Carlo ortalaması,-26.1% / -26.1%,S1'in iki katı (doğrusal yaklaşım),True
+"S2 (%20 vergi): obezite yaygınlığında göreli azalma, 10. yıl, 15+ kohort",0.86 [0.51; 1.26] %,"OP74: %0,7 (%20 vergi)",True
+"S2 (%20 vergi): obezite yaygınlığında göreli azalma, 20. yıl, başlangıçta 35+ kohort",0.50 [0.30; 0.74] %,"OP74: %0,7 (%20 vergi, 20 yıl)",True
